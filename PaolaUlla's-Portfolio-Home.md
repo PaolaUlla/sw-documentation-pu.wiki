@@ -8,3 +8,5 @@ Here is my documentation
 
 ### Subtitle
 ![This is a text image of a histogram](https://github.com/PaolaUlla/sw-documentation-pu/blob/main/Combo.PNG)
+
+[kaffrina@gmail.com](mailto:kaffrina@gmail.com)
